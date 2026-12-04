@@ -24,6 +24,8 @@ Backups are created with owner-only file permissions and may contain private ext
 
 ## Restore
 
+Use the restore mechanism only with a clean, newly created Firefox profile. It may mangle profile data or overwrite existing extension data, and its safety with profiles that already contain data is not guaranteed.
+
 Choose a profile, the extensions to install, and then which of those extensions should receive their backed-up data. Confirm the final summary to proceed. The browser must remain closed throughout.
 
 Packages are staged for Firefox to install on its next start, preserving each extension's user-disabled state. Firefox still enforces signatures, compatibility and blocklists, and may reject an extension or require approval. Older backups are supported if their metadata contains `userDisabled`. The target must have `addonStartup.json.lz4`; if missing, start and close Firefox once first.
