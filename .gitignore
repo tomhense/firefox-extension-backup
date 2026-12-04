@@ -1,0 +1,20 @@
+# Local browser profiles and extracted backups
+/13uhsy42.test/
+/ublock-backup/
+/firefoxext/
+*.zip
+*.xpi
+*.sqlite*
+*.db
+/firefox-indexeddb-*.json
+/ublock-decoded.json
+
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
